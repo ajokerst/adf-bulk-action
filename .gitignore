@@ -1,5 +1,10 @@
+# Written by the tool next to the script
+ADF_BulkAction.settings.json
+logs/
 *.log
+
+# Personal files that may be saved into the folder
+AdfBulkAction_MassStartStop_History.json
 exports/
-AdfBulkAction_*/
-.vscode/
-Thumbs.db
+export/
+.env
