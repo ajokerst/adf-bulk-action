@@ -1,0 +1,5 @@
+*.log
+exports/
+AdfBulkAction_*/
+.vscode/
+Thumbs.db
