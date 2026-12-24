@@ -4,6 +4,12 @@ A Windows desktop tool for making the same change to many Azure Data Factory (AD
 
 It edits the JSON files in that repository and commits them to the branch you choose. It does not call the live data factory: your changes go live when you publish from ADF Studio, or when your release pipeline runs.
 
+![Editing a trigger: two pipelines are being added and one removed](docs/screenshots/edit-trigger.png)
+
+![The review window lists the changed file and shows the exact lines that change before anything is committed](docs/screenshots/review.png)
+
+*Sample data.*
+
 ## Pages
 
 | Menu | Page | What it does |
